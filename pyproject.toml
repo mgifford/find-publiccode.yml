@@ -3,7 +3,7 @@ name = "find-publiccode-yml"
 version = "0.1.0"
 description = "Discovery and validation framework for publiccode.yml files"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = [
     "requests>=2.31.0",
     "PyYAML>=6.0",
