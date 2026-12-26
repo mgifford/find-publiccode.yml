@@ -131,7 +131,7 @@ All runs log:
 
 ## Dependencies
 
-- Python 3.9+
+- Python 3.10+
 - PyYAML
 - requests
 - validators

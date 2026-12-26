@@ -7,7 +7,7 @@ security risk management through version and license visibility.
 
 | Component | Type | Version / Constraint | Source | License (to verify) | Notes |
 | --- | --- | --- | --- | --- | --- |
-| Python | Runtime | `>=3.9` | `pyproject.toml` | Python Software Foundation License | Required runtime |
+| Python | Runtime | `>=3.10` | `pyproject.toml` | Python Software Foundation License | Required runtime |
 | uv | Package / env manager | tool (`uv`) | `setup.sh`, local tooling | MIT | Used for dependency sync and command execution |
 | requests | Python dependency | `>=2.31.0` | `pyproject.toml` | Apache-2.0 | HTTP client |
 | PyYAML | Python dependency | `>=6.0` | `pyproject.toml` | MIT | YAML parsing |
